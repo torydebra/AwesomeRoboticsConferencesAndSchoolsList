@@ -91,6 +91,19 @@
     "note": "AIRC brings together researchers and engineers working across AI, robotics, and control systems, including topics such as machine learning, computer vision, autonomous systems, collaborative and humanoid robots, and the integration of control with AI and IoT. Accepted and registered papers are peer-reviewed and published in the conference proceedings. Recent AIRC proceedings have been indexed in IEEE Xplore, Ei Compendex, and Scopus."
   },
   {
+    "shortName": "EXPLORA",
+    "name": "Foraging for Information: Dynamics of Exploratory Movements and Perception",
+    "start": "2027-04-12",
+    "end": "2027-04-15",
+    "deadline": "2026-12-14",
+    "city": "Prague",
+    "country": "Czech Republic",
+    "link": "https://staff.utia.cas.cz/filip/conf/27EXPLORA/",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/YgqVcG5RwHyvNRBx9",
+    "note": "The workshop brings together researchers, doctoral students, and practitioners interested in how active exploration shapes perception of materials, objects, and spaces. Although organized within the EXPLORA network, the workshop is open to submissions from the wider international community."
+  },
+  {
     "shortName": "ISMR",
     "name": "International Symposium on Medical Robotics",
     "start": "2027-04-27",
@@ -102,6 +115,19 @@
     "type": "Conference",
     "addressLink": "",
     "note": "The 2027 International Symposium on Medical Robotics (ISMR) will be held in Nashville, Tennessee, at Vanderbilt University from April 27-29, 2027. The symposium will begin with the workshop(s)/tutorial(s) held on April 27, and the subsequent single-track symposium presentations from April 28-29. This symposium will feature invited talks and workshops in addition to single-track oral/poster presentations of original research."
+  },
+  {
+    "shortName": "CROS",
+    "name": "Brazilian Conference on Robotics",
+    "start": "2027-04-27",
+    "end": "2027-04-30",
+    "deadline": "2026-12-28",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "link": "https://sbrobotica.org/cros2027/",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/kNYPpZJn8KN2Msrs5",
+    "note": ""
   },
   {
     "shortName": "ICRA",
@@ -134,13 +160,26 @@
     "name": "AI & Robotics Odyssey",
     "start": "2027-06-14",
     "end": "2027-06-18",
-    "deadline": "2026-12-01",
+    "deadline": "2026-12-14",
     "city": "Lavrio (cruise)",
     "country": "Greece",
     "link": "https://icsdweb.aegean.gr/aegeanrbtcs/airodyssey/",
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/4oE9Aw8UsJnC8PwH8",
     "note": "AIRodyssey is a single-track residential conference bringing AI and robotics researchers together for four days, with one thematic day"
+  },
+  {
+    "shortName": "ICUAS",
+    "name": "2027 International Conference on Unmanned Aircraft Systems",
+    "start": "2027-06-14",
+    "end": "2027-06-17",
+    "deadline": "2027-02-05",
+    "city": "Fortaleza",
+    "country": "Brazil",
+    "link": "https://uasconferences.com/2027_icuas/",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/yKskKzXGefqrCqcb6",
+    "note": "ICUAS 2027 centers around a wide spectrum of topics that relate to unmanned aviation. The main theme of ICUAS 2027 is AI-Based Aerial Robotics and Ethical AI."
   },
   {
     "shortName": "IV",
@@ -169,6 +208,19 @@
     "note": ""
   },
   {
+    "shortName": "ROBOCUP",
+    "name": "RoboCup",
+    "start": "2027-06-17",
+    "end": "2027-06-21",
+    "deadline": "",
+    "city": "Nuremburg",
+    "country": "Germany",
+    "link": "https://2027.robocup.org/",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/r61tbUUXcQAJSPVN8",
+    "note": ""
+  },
+  {
     "shortName": "ReMAR",
     "name": "International Conference on Reconfigurable Mechanisms and Robots",
     "start": "2027-06-27",
@@ -193,6 +245,19 @@
     "type": "Conference",
     "addressLink": "",
     "note": " This meeting not only provides a platform for dissemination and discussion of the state-of-the-art in research but also creates opportunities for networking with colleagues from around the world. The conference features conference awards, contributed sessions, invited sessions, tutorial workshops, special sessions, plenary talks, student programs, as well as committee meetings, industry programs, and social functions."
+  },
+  {
+    "shortName": "RoMoCo",
+    "name": "14th International Workshop on Robot Motion and Control",
+    "start": "2027-06-30",
+    "end": "2027-07-02",
+    "deadline": "2027-02-13",
+    "city": "Poznań",
+    "country": "Poland",
+    "link": "https://romoco.put.poznan.pl/",
+    "type": "Workshop",
+    "addressLink": "https://maps.app.goo.gl/stnzHshb4tZjNgY19",
+    "note": "RoMoCo 2027 is the 14th International Workshop on Robot Motion and Control, hosted by Poznan University of Technology. The workshop focuses on robot motion planning, control, perception, autonomous systems, multi-robot coordination, machine learning in robotics, and human-robot cooperation. The venue is the Poznan University of Technology Lecture Center, Piotrowo 2, Poznań, Poland. Paper submission deadline: February 13, 2027; acceptance notification: April 23, 2027; revised paper deadline: May 24, 2027. Proceedings are intended for publication in IEEE Xplore."
   },
   {
     "shortName": "CableCon",
@@ -234,6 +299,19 @@
     "note": "Since 1983, ICAR has led the way in robotics innovation. A comprehensive range of robotics issues, including robotic vision, cognitive robotics, humanoid robots, and many more, will be covered through oral presentations, practical workshops, and plenary speeches by well-known specialists. ICAR has always been a driving force behind innovative contributions, ground-breaking concepts, and novel viewpoints that push the limits of robotics technology and research. This edition will focus on DEEP TECH ROBOTICS AND EMBODIED AI and will target the issues and opportunities – for research and science-driven innovation – of applying AI to Robotics, in particular for biomedical robotics, biorobotics, soft robotics and the intertwining of them. We will provide a gathering occasion for a large bustling area spanning from an Austro-Hungarian mittel-europa to the Adriatic , the southern Slavic countries, Greece and Turkey. We will offer a stage to local unicorns and technology companies." 
   },
   {
+    "shortName": "WH",
+    "name": "IEEE World Haptics Conference",
+    "start": "2027-07-13",
+    "end": "2027-07-16",
+    "deadline": "2027-01-29",
+    "city": "Boston, MA",
+    "country": "USA",
+    "link": "https://2027.worldhaptics.org/",
+    "type": "Conference",
+    "addressLink": "",
+    "note": "It is our pleasure to invite you to the IEEE World Haptics Conference 2027. The conference will take place in Boston, Massachusetts in the USA on the 13th to 16th of July 2027. The IEEE World Haptics Conference (WHC) is the premier international conference covering various aspects of haptics, including the scientific findings, technological developments, and applications. WHC is a joint gathering of IEEE Haptics Symposium and Eurohaptics Conference which takes place in alternate years and rotates among North America, Europe and Asia. The conference is a vibrant environment for sharing the most up-to-date research advancements in the field of haptics, leading to new collaborations, fruitful scientific discussions, engagement of young researchers, and charting the future role of haptic technology in enhancing human life."
+  },
+  {
     "shortName": "ECMR",
     "name": "European Conference on Mobile Robots",
     "start": "2027-08-31",
@@ -247,6 +325,19 @@
     "note": "The European Conference on Mobile Robots (ECMR) is a well-established biennial conference in the area of mobile robotics and mobile human-robot systems. The 13th edition takes place at the Thessaloniki Olympic Museum, Greece, including workshops and tutorials on 31 August and the main conference on 1-3 September 2027."
   },
   {
+    "shortName": "RO-MAN",
+    "name": "IEEE International Conference on Robot and Human Interactive Communication",
+    "start": "2027-08-23",
+    "end": "2027-08-27",
+    "deadline": "2027-03-05",
+    "city": "Waterloo",
+    "country": "Canada",
+    "link": "https://ro-man2027.ca/",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/5N99AovTEiV2nvPt7",
+    "note": "The 36th IEEE International Conference on Robot and Human Interactive Communication, RO-MAN 2027, will bring together researchers, practitioners, and industry leaders to present cutting-edge innovations and the latest developments in the rapidly evolving field of Human-Robot Interaction. Under the theme, “Ethical, Affective, and Transparent HRI Across Cultures” the conference will explore how robotic systems can be designed to interact with people responsibly. The theme reflects our commitment to advancing human-centered technologies that respect ethical principles, recognize and respond to human emotions, foster trust through transparency, and account for cultural differences in human-robot interaction. Through collaboration and knowledge exchange, RO-MAN 2027 aims to shape a future in which robotic technologies enhance human well-being and contribute positively to societies around the world. Join us in advancing inclusive, trustworthy, and culturally responsive Human-Robot Interaction for present and future generations."
+  },
+  {
     "shortName": "CARA",
     "name": "Conference on Agricultural Robotics and Automation",
     "start": "2027-09-23",
@@ -258,6 +349,19 @@
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/v49T1BtWFrWWCCfD8",
     "note": "The Conference on Agricultural Robotics and Automation aims to bring together researchers working on both fundamental developments in robotics and automation and their application in agriculture."
+  },
+  {
+    "shortName": "ECAI",
+    "name": "30th European Conference on Artificial Intelligence",
+    "start": "2027-10-02",
+    "end": "2027-10-07",
+    "deadline": "2027-04-30",
+    "city": "Athens",
+    "country": "Greece",
+    "link": "https://ecai2027.org/index.html",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/5shT78Z9RcTF6SY39",
+    "note": "The 30th European Conference on Artificial Intelligence (ECAI 2027) covers artificial intelligence research, including machine learning, multi-agent systems, natural language processing, planning, and responsible AI. The main conference venue is the Megaron Athens International Conference Center. The pre-conference programme (workshops, tutorials and Doctoral Consortium) takes place at the School of Science, National and Kapodistrian University of Athens, on October 2–3; the main conference is at Megaron on October 4–7. Main Track full-paper submission deadline: April 30, 2027 (23:59 AoE); abstract deadline: April 26, 2027."
   },
   {
     "shortName": "ROSCON",
@@ -275,14 +379,14 @@
   {
     "shortName": "IROS",
     "name": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
-    "start": "2027",
-    "end": "2027",
+    "start": "2027-09-27",
+    "end": "2027-10-01",
     "deadline": "2027-03-01",
     "city": "Florence",
     "country": "Italy",
-    "link": "",
+    "link": "https://2027.ieee-iros.org/",
     "type": "Conference",
-    "addressLink": "https://maps.app.goo.gl/RuFsdTq3TdiZCAaG7",
+    "addressLink": "https://maps.app.goo.gl/Aca6qphuBuabAo4A9",
     "note": "Human-centric robotics development is a mandatory challenge for real deployment of cooperative, trustworthy and acceptable robotic solutions and services. Digital transformation will also involve robotics, favoring synergies with artificial intelligence and IOT and spreading their use in every daily life environments. Robotics for sustainability in today’s world is a promising challenge to address climate change, enhance recycling, make manufacturing, mobility, food and daily life more and more."
   }
 ]

@@ -26,7 +26,7 @@ class Conference:
 
 
 def create_conference(row):
-    print("create cond")
+    print("creating conference")
     is_conf = row.find(attrs={'class':'tec-events-calendar-list__category tribe-events-calendar__category--conferences'})
     if is_conf is None:
         return None
@@ -76,8 +76,20 @@ def create_conference(row):
     conf_date_end = row.find(class_="tribe-event-date-end").text
     conf_date_end_split = conf_date_end.split("@")[0].strip()
 
-    conf_date_end_with_year = f"{conf_date_end_split} {start_datetime.year}"
-    end = datetime.strptime(conf_date_end_with_year, "%B %d %Y").strftime("%Y-%m-%d")
+    # Handle end dates with or without an explicit year
+    try:
+        end_datetime = datetime.strptime(conf_date_end_split, "%B %d, %Y")
+    except ValueError:
+        end_datetime = datetime.strptime(
+            f"{conf_date_end_split} {start_datetime.year}",
+            "%B %d %Y"
+        )
+
+        # Handle conferences spanning two calendar years
+        if end_datetime < start_datetime:
+            end_datetime = end_datetime.replace(year=start_datetime.year + 1)
+
+    end = end_datetime.strftime("%Y-%m-%d")
 
     # print(start)
     # print(end)

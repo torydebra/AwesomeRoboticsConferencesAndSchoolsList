@@ -1636,5 +1636,18 @@
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/P34fNisb5WXAevR37",
     "note": "The theme of IEEE ROBIO 2026 is \u201cBiomimetic Robots Empowered by AI\u201d, reflecting the ever-growing interests in research, development, and applications in the dynamic and exciting areas of robotics and biomimetics."
+  },
+  {
+    "shortName": "RAAI",
+    "name": "6th International Conference on Robotics, Automation, and Artificial Intelligence",
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "deadline": "2026-11-10",
+    "city": "Singapore",
+    "country": "Singapore",
+    "link": "https://www.raai.net/",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/TH9hrevPxcKg37TM9",
+    "note": ""
   }
 ]

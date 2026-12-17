@@ -13,6 +13,32 @@
     "note": ""
   },
   {
+    "shortName": "SII",
+    "name": "IEEE/SICE International Symposium on System Integration",
+    "start": "2027-01-11",
+    "end": "2027-01-14",
+    "deadline": "2026-09-10",
+    "city": "Kobe",
+    "country": "Japan",
+    "link": "https://sii2027.sice-si.org/",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/5oqs8e5Q2Ze5Whgo9",
+    "note": ""
+  },
+  {
+    "shortName": "WcAISR",
+    "name": "World Conference on Autonomous Intelligent Systems & Robotics",
+    "start": "2027-01-21",
+    "end": "2027-01-22",
+    "deadline": "2026-09-20",
+    "city": "Mohali",
+    "country": "India",
+    "link": "https://www.cuchd.in/conference/wcaisr-2027/",
+    "type": "Conference",
+    "addressLink": "",
+    "note": ""
+  },
+  {
     "shortName": "ICARA",
     "name": "International Conference on Automation, Robotics and Applications",
     "start": "2027-02-25",
@@ -39,6 +65,45 @@
     "note": "An international scientific symposium on modeling, integration, coordination, and operation of systems spanning multiple engineering and computational domains."
   },
   {
+    "shortName": "ICMRE",
+    "name": "13th International Conference on Mechatronics and Robotics Engineering",
+    "start": "2027-03-03",
+    "end": "2027-03-05",
+    "deadline": "2026-12-25",
+    "city": "Grimstad",
+    "country": "Norway",
+    "link": "https://www.icmre.org/",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/qbDFkckDoyoPngkK7",
+    "note": ""
+  },
+  {
+    "shortName": "ARSO",
+    "name": "IEEE International Conference on Advanced Robotics and its Social Impacts",
+    "start": "2027-03-13",
+    "end": "2027-03-15",
+    "deadline": "2026-12-15",
+    "city": "Mountain View, CA",
+    "country": "USA",
+    "link": "https://2027.ieee-arso.org/conference-venue/",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/QmS76d2mGNTAVwnz7",
+    "note": ""
+  },
+  {
+    "shortName": "IC2AI",
+    "name": "IEEE International Conference on Control, Automation, and Instrumentation",
+    "start": "2027-03-17",
+    "end": "2027-03-19",
+    "deadline": "2026-12-31",
+    "city": "Byblos",
+    "country": "Lebanon",
+    "link": "https://www.ic2ai.org/",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/D4vjLF4px3Em35SM8",
+    "note": ""
+  },
+  {
     "shortName": "HRI",
     "name": "ACM/IEEE International Conference on Human-Robot Interaction",
     "start": "2027-03-08",
@@ -62,7 +127,7 @@
     "link": "https://robosoft27.com/",
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/GJwih3LoXPteBdsc7",
-    "note": "The theme for the 10th IEEE International Conference on Soft Robotics (Robosoft27) centres on “Soft Robotics in the Wild”, emphasizing both the source of endless bioinspiration that drives our field, and the ongoing maturation of soft robotics technology into deployment in tough natural environments."
+    "note": "The theme for the 10th IEEE International Conference on Soft Robotics (Robosoft27) centres on \u201cSoft Robotics in the Wild\u201d, emphasizing both the source of endless bioinspiration that drives our field, and the ongoing maturation of soft robotics technology into deployment in tough natural environments."
   },
   {
     "shortName": "SAC-IRMAS",
@@ -122,7 +187,7 @@
     "start": "2027-04-27",
     "end": "2027-04-30",
     "deadline": "2026-12-28",
-    "city": "São Paulo",
+    "city": "S\u00e3o Paulo",
     "country": "Brazil",
     "link": "https://sbrobotica.org/cros2027/",
     "type": "Conference",
@@ -148,7 +213,7 @@
     "start": "2027-06-01",
     "end": "2027-06-04",
     "deadline": "2026-12-04",
-    "city": "Veszprém",
+    "city": "Veszpr\u00e9m",
     "country": "Hungary",
     "link": "https://2027.cogsima.org",
     "type": "Conference",
@@ -192,7 +257,7 @@
     "link": "https://ieee-iv.org/2027/",
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/271DzJFLLSP4sHfs5",
-    "note": "The IEEE Intelligent Vehicles Symposium is a premier forum sponsored by the IEEE Intelligent Transportation Systems Society (ITSS). Researchers, engineers, practitioners, and students from industry, universities, and government agencies are invited to present their latest work and to discuss research and applications for Intelligent Vehicles and Vehicle–Infrastructure Cooperation. The conference offers technical sessions, workshops, poster sessions, exhibitions, and more."
+    "note": "The IEEE Intelligent Vehicles Symposium is a premier forum sponsored by the IEEE Intelligent Transportation Systems Society (ITSS). Researchers, engineers, practitioners, and students from industry, universities, and government agencies are invited to present their latest work and to discuss research and applications for Intelligent Vehicles and Vehicle\u2013Infrastructure Cooperation. The conference offers technical sessions, workshops, poster sessions, exhibitions, and more."
   },
   {
     "shortName": "L4DC",
@@ -252,12 +317,12 @@
     "start": "2027-06-30",
     "end": "2027-07-02",
     "deadline": "2027-02-13",
-    "city": "Poznań",
+    "city": "Pozna\u0144",
     "country": "Poland",
     "link": "https://romoco.put.poznan.pl/",
     "type": "Workshop",
     "addressLink": "https://maps.app.goo.gl/stnzHshb4tZjNgY19",
-    "note": "RoMoCo 2027 is the 14th International Workshop on Robot Motion and Control, hosted by Poznan University of Technology. The workshop focuses on robot motion planning, control, perception, autonomous systems, multi-robot coordination, machine learning in robotics, and human-robot cooperation. The venue is the Poznan University of Technology Lecture Center, Piotrowo 2, Poznań, Poland. Paper submission deadline: February 13, 2027; acceptance notification: April 23, 2027; revised paper deadline: May 24, 2027. Proceedings are intended for publication in IEEE Xplore."
+    "note": "RoMoCo 2027 is the 14th International Workshop on Robot Motion and Control, hosted by Poznan University of Technology. The workshop focuses on robot motion planning, control, perception, autonomous systems, multi-robot coordination, machine learning in robotics, and human-robot cooperation. The venue is the Poznan University of Technology Lecture Center, Piotrowo 2, Pozna\u0144, Poland. Paper submission deadline: February 13, 2027; acceptance notification: April 23, 2027; revised paper deadline: May 24, 2027. Proceedings are intended for publication in IEEE Xplore."
   },
   {
     "shortName": "CableCon",
@@ -296,7 +361,7 @@
     "link": "https://2027.ieee-icar.org/",
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/G7EynhLwvYPHNkbW7",
-    "note": "Since 1983, ICAR has led the way in robotics innovation. A comprehensive range of robotics issues, including robotic vision, cognitive robotics, humanoid robots, and many more, will be covered through oral presentations, practical workshops, and plenary speeches by well-known specialists. ICAR has always been a driving force behind innovative contributions, ground-breaking concepts, and novel viewpoints that push the limits of robotics technology and research. This edition will focus on DEEP TECH ROBOTICS AND EMBODIED AI and will target the issues and opportunities – for research and science-driven innovation – of applying AI to Robotics, in particular for biomedical robotics, biorobotics, soft robotics and the intertwining of them. We will provide a gathering occasion for a large bustling area spanning from an Austro-Hungarian mittel-europa to the Adriatic , the southern Slavic countries, Greece and Turkey. We will offer a stage to local unicorns and technology companies." 
+    "note": "Since 1983, ICAR has led the way in robotics innovation. A comprehensive range of robotics issues, including robotic vision, cognitive robotics, humanoid robots, and many more, will be covered through oral presentations, practical workshops, and plenary speeches by well-known specialists. ICAR has always been a driving force behind innovative contributions, ground-breaking concepts, and novel viewpoints that push the limits of robotics technology and research. This edition will focus on DEEP TECH ROBOTICS AND EMBODIED AI and will target the issues and opportunities \u2013 for research and science-driven innovation \u2013 of applying AI to Robotics, in particular for biomedical robotics, biorobotics, soft robotics and the intertwining of them. We will provide a gathering occasion for a large bustling area spanning from an Austro-Hungarian mittel-europa to the Adriatic , the southern Slavic countries, Greece and Turkey. We will offer a stage to local unicorns and technology companies."
   },
   {
     "shortName": "WH",
@@ -335,7 +400,7 @@
     "link": "https://ro-man2027.ca/",
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/5N99AovTEiV2nvPt7",
-    "note": "The 36th IEEE International Conference on Robot and Human Interactive Communication, RO-MAN 2027, will bring together researchers, practitioners, and industry leaders to present cutting-edge innovations and the latest developments in the rapidly evolving field of Human-Robot Interaction. Under the theme, “Ethical, Affective, and Transparent HRI Across Cultures” the conference will explore how robotic systems can be designed to interact with people responsibly. The theme reflects our commitment to advancing human-centered technologies that respect ethical principles, recognize and respond to human emotions, foster trust through transparency, and account for cultural differences in human-robot interaction. Through collaboration and knowledge exchange, RO-MAN 2027 aims to shape a future in which robotic technologies enhance human well-being and contribute positively to societies around the world. Join us in advancing inclusive, trustworthy, and culturally responsive Human-Robot Interaction for present and future generations."
+    "note": "The 36th IEEE International Conference on Robot and Human Interactive Communication, RO-MAN 2027, will bring together researchers, practitioners, and industry leaders to present cutting-edge innovations and the latest developments in the rapidly evolving field of Human-Robot Interaction. Under the theme, \u201cEthical, Affective, and Transparent HRI Across Cultures\u201d the conference will explore how robotic systems can be designed to interact with people responsibly. The theme reflects our commitment to advancing human-centered technologies that respect ethical principles, recognize and respond to human emotions, foster trust through transparency, and account for cultural differences in human-robot interaction. Through collaboration and knowledge exchange, RO-MAN 2027 aims to shape a future in which robotic technologies enhance human well-being and contribute positively to societies around the world. Join us in advancing inclusive, trustworthy, and culturally responsive Human-Robot Interaction for present and future generations."
   },
   {
     "shortName": "CARA",
@@ -361,7 +426,7 @@
     "link": "https://ecai2027.org/index.html",
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/5shT78Z9RcTF6SY39",
-    "note": "The 30th European Conference on Artificial Intelligence (ECAI 2027) covers artificial intelligence research, including machine learning, multi-agent systems, natural language processing, planning, and responsible AI. The main conference venue is the Megaron Athens International Conference Center. The pre-conference programme (workshops, tutorials and Doctoral Consortium) takes place at the School of Science, National and Kapodistrian University of Athens, on October 2–3; the main conference is at Megaron on October 4–7. Main Track full-paper submission deadline: April 30, 2027 (23:59 AoE); abstract deadline: April 26, 2027."
+    "note": "The 30th European Conference on Artificial Intelligence (ECAI 2027) covers artificial intelligence research, including machine learning, multi-agent systems, natural language processing, planning, and responsible AI. The main conference venue is the Megaron Athens International Conference Center. The pre-conference programme (workshops, tutorials and Doctoral Consortium) takes place at the School of Science, National and Kapodistrian University of Athens, on October 2\u20133; the main conference is at Megaron on October 4\u20137. Main Track full-paper submission deadline: April 30, 2027 (23:59 AoE); abstract deadline: April 26, 2027."
   },
   {
     "shortName": "ROSCON",
@@ -387,6 +452,6 @@
     "link": "https://2027.ieee-iros.org/",
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/Aca6qphuBuabAo4A9",
-    "note": "Human-centric robotics development is a mandatory challenge for real deployment of cooperative, trustworthy and acceptable robotic solutions and services. Digital transformation will also involve robotics, favoring synergies with artificial intelligence and IOT and spreading their use in every daily life environments. Robotics for sustainability in today’s world is a promising challenge to address climate change, enhance recycling, make manufacturing, mobility, food and daily life more and more."
+    "note": "Human-centric robotics development is a mandatory challenge for real deployment of cooperative, trustworthy and acceptable robotic solutions and services. Digital transformation will also involve robotics, favoring synergies with artificial intelligence and IOT and spreading their use in every daily life environments. Robotics for sustainability in today\u2019s world is a promising challenge to address climate change, enhance recycling, make manufacturing, mobility, food and daily life more and more."
   }
 ]

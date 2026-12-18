@@ -18,9 +18,9 @@
     "start": "2028-05-15",
     "end": "2028-05-19",
     "deadline": "",
-    "city": "Guadalajara",
-    "country": "Mexico",
-    "link": "",
+    "city": "Riocentro",
+    "country": "Brazil",
+    "link": "https://2028.ieee-icra.org/",
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/qQERfrsqDEGzvsKt6",
     "note": ""
@@ -28,14 +28,14 @@
   {
     "shortName": "CASE",
     "name": "International Conference on Automation Science and Engineering",
-    "start": "2028",
-    "end": "2028",
+    "start": "2028-08-13",
+    "end": "2028-08-17",
     "deadline": "",
     "city": "Chicago, IL",
     "country": "USA",
-    "link": "",
+    "link": "https://2028.ieeecase.org/",
     "type": "Conference",
-    "addressLink": "",
+    "addressLink": "https://maps.app.goo.gl/irvAhzrzzYuHfuAG7",
     "note": ""
   },
   {

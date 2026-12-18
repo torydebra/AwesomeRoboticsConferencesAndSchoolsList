@@ -11,5 +11,18 @@
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/F4EqXnf7qQBUeyqm9",
     "note": "ICRA covers all fields of robotics and automation and is the main conference of Robotics and Automation Society"
+  },
+  {
+    "shortName": "IROS",
+    "name": "IEEE International Conference on Intelligent Robots and Systems",
+    "start": "2030",
+    "end": "2030",
+    "deadline": "",
+    "city": "Utrecht",
+    "country": "Netherlands",
+    "link": "",
+    "type": "Conference",
+    "addressLink": "",
+    "note": ""
   }
 ]

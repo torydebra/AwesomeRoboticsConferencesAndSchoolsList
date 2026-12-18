@@ -377,6 +377,19 @@
     "note": "It is our pleasure to invite you to the IEEE World Haptics Conference 2027. The conference will take place in Boston, Massachusetts in the USA on the 13th to 16th of July 2027. The IEEE World Haptics Conference (WHC) is the premier international conference covering various aspects of haptics, including the scientific findings, technological developments, and applications. WHC is a joint gathering of IEEE Haptics Symposium and Eurohaptics Conference which takes place in alternate years and rotates among North America, Europe and Asia. The conference is a vibrant environment for sharing the most up-to-date research advancements in the field of haptics, leading to new collaborations, fruitful scientific discussions, engagement of young researchers, and charting the future role of haptic technology in enhancing human life."
   },
   {
+    "shortName": "CASE",
+    "name": "International Conference on Automation Science and Engineering",
+    "start": "2027-08-23",
+    "end": "2027-08-27",
+    "deadline": "2027-03-01",
+    "city": "Linz",
+    "country": "Austria",
+    "link": "https://2027.ieeecase.org/",
+    "type": "Conference",
+    "addressLink": "",
+    "note": ""
+  },
+  {
     "shortName": "ECMR",
     "name": "European Conference on Mobile Robots",
     "start": "2027-08-31",

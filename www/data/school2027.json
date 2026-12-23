@@ -45,6 +45,21 @@
         "note": "The Seasonal School will introduce participants to the urgent topic of textile-based robotics, providing them with interdisciplinary tools to design robots based on textiles, how to leverage the unique properties of these materials to devise wearable and non-wearable robotic tools, and for the understanding of their role in human empowerment, combining engineering, biomechanical, clinical, and regulatory aspects. This objective will be pursued through a mix of theoretical lessons accompanied by hands-on laboratory activities, fulfilling the gap between theoretical and practical aspects."
     },
     {
+        "shortName": "MobiLab",
+        "name": "Robotics and Embodied AI Summer School",
+        "start": "2027-02-15",
+        "end": "2027-02-19",
+        "deadline": "2026-12-30",
+        "city": "Joinville",
+        "country": "Brazil",
+        "link": "https://mobilab.joinville.udesc.br/summerschool/",
+        "type": "School",
+        "cost": "free/R$2,500",
+        "costNote": "students/industry", 
+        "addressLink": "https://maps.app.goo.gl/yE2cpqW6pN21nz6c8",
+        "note": "The Summer School presents the tools and methods MobiLab uses every day to train students in robotics and AI. The course covers the full cycle of a project: building the hardware, simulating, integrating with ROS 2, teleoperating, collecting data and training an AI model."
+    },
+    {
         "shortName": "NENGO",
         "name": "Nengo Summer School",
         "start": "2027-05-30",

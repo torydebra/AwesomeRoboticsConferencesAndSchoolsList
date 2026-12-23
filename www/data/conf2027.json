@@ -235,7 +235,7 @@
   },
   {
     "shortName": "ICUAS",
-    "name": "2027 International Conference on Unmanned Aircraft Systems",
+    "name": "International Conference on Unmanned Aircraft Systems",
     "start": "2027-06-14",
     "end": "2027-06-17",
     "deadline": "2027-02-05",
@@ -245,6 +245,19 @@
     "type": "Conference",
     "addressLink": "https://maps.app.goo.gl/yKskKzXGefqrCqcb6",
     "note": "ICUAS 2027 centers around a wide spectrum of topics that relate to unmanned aviation. The main theme of ICUAS 2027 is AI-Based Aerial Robotics and Ethical AI."
+  },
+  {
+    "shortName": "ISIEA",
+    "name": "International Symposium on Industrial Engineering and Automation",
+    "start": "2027-06-14",
+    "end": "2027-06-16",
+    "deadline": "2027-01-31",
+    "city": "Bolzano",
+    "country": "Italy",
+    "link": "https://www.unibz.it/en/events/6th-international-symposium-on-industrial-engineering-and-automation-isiea-2027",
+    "type": "Conference",
+    "addressLink": "https://maps.app.goo.gl/gzqmk3yj6Nhrru5a7",
+    "note": ""
   },
   {
     "shortName": "IV",
